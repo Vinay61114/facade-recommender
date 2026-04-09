@@ -144,7 +144,7 @@ def encode_image(image_file):
 
 
 def analyze_facade(image_b64, primary_concern, setting, light_pref):
-    client = anthropic.Anthropic()
+    client = anthropic.Anthropic(api_key=st.secrets["sk-ant-api03-ecO...0wAA"])
 
     concern_map = {
         "Solar heat gain / glare reduction": "solar heat gain and glare reduction",
